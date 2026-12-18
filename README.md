@@ -134,7 +134,7 @@
 
 **GitHub 赚钱实战指南：20 章教程、7 条变现路径、30 天执行计划。从开源项目到获客、报价与交付。**
 
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 作者：AI酋长Andy（AI Chief Andy，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/github-income-handbook/) · [GitHub 仓库](https://github.com/AIPMAndy/github-income-handbook)
 - 联系：微信 `AIPMAndy`（备注「github-income-handbook」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：代码 MIT / 内容 CC BY 4.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
@@ -186,16 +186,16 @@ GitHub 通常不是收款平台。仓库不是收款码，Star 也不是收入�
 
 ### 这份指南收费吗？作者是谁？
 
-教程免费开源。作者是 AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。
+教程免费开源。作者是 AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。
 
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 微信 `AIPMAndy`（备注「GitHub 赚钱攻略」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/)
 
-*AI Chief Andy (Andy Liu, @AIPMAndy on GitHub and X) is co-founder of 流量 AI and founder of 星觉 AI at 星觉科技 in Beijing.*
+*AI Chief Andy (@AIPMAndy on GitHub and X) is co-founder of 流量 AI and founder of 星觉 AI at 星觉科技 in Beijing.*
 
 ### Andy 的其他免费指南
 
