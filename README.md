@@ -129,6 +129,14 @@
 4. 修改微信 / 官网，在 `assets/app.js` 的 `PUBLIC_CONTACT` 常量中更新；
 5. 运行 `python3 scripts/check.py` 做基础自检，`node --check assets/app.js` 做语法检查。
 
+## 一次可核对的练习
+
+**GitHub 有人点了 Star，怎样判断是否需要付费支持？** Star 只表明有人标记了仓库。先让新用户按 README 跑通一个样例，记录首次失败的位置，再核对是否需要额外支持。
+
+[按步骤核对](practice-example.md) · [读取输入和预期结果](practice-example.json) · [网页练习](https://aipmandy.github.io/github-income-handbook/?lang=zh&example=2#exercise)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 

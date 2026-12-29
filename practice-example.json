@@ -1,0 +1,60 @@
+{
+  "format": "worked-example/v1",
+  "guide": "github-income-handbook",
+  "canonical": "https://aipmandy.github.io/github-income-handbook/#worked-example",
+  "type": "teaching_example",
+  "authentication": false,
+  "read_only": true,
+  "question": "GitHub 有人点了 Star，怎样判断是否需要付费支持？",
+  "answer": "Star 只表明有人标记了仓库。先让新用户按 README 跑通一个样例，记录首次失败的位置，再核对是否需要额外支持。",
+  "inputs": {
+    "stage": "working_code",
+    "sample": [
+      4,
+      4,
+      7
+    ]
+  },
+  "expected_output": {
+    "unique_in_order": [
+      4,
+      7
+    ],
+    "trial_verified": null,
+    "paid_intent": null
+  },
+  "steps": "选“已有代码”。假设工具承诺按原顺序去重，给它样例 4、4、7。只对照输入和预期输出，无需安装任何软件。",
+  "result": "预期只保留 4、7。没有试用记录时，把“安装成功”和“愿意付费”都记为未知。",
+  "on_error": "如果结果不同，补记版本、步骤、预期和实际结果。先修复免费示例。",
+  "next_step": "用需求访谈模板核对最近一次卡点、替代方案和实际成本。",
+  "evidence_boundary": "教学演示。未核验真实用户需求、订单或回款。",
+  "source_review": "2026-12-29",
+  "action": "https://aipmandy.github.io/github-income-handbook/?lang=zh&example=2#exercise",
+  "markdown": "https://aipmandy.github.io/github-income-handbook/practice-example.md",
+  "sources": [
+    {
+      "title": "需求访谈模板",
+      "title_en": "Interview sheet",
+      "url": "https://aipmandy.github.io/github-income-handbook/templates/problem-interview.md"
+    },
+    {
+      "title": "README 验收标准",
+      "title_en": "README checklist",
+      "url": "https://aipmandy.github.io/github-income-handbook/chapters/04-readme.md"
+    },
+    {
+      "title": "GitHub 官方说明",
+      "title_en": "GitHub Docs",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+    }
+  ],
+  "en": {
+    "question": "Do GitHub stars show demand for paid support?",
+    "answer": "A star is a bookmark signal. Check whether someone can run a README example and where they get stuck before discussing support.",
+    "steps": "Choose Working code. For a fictional tool that removes duplicates in order, compare 4, 4, 7 with the expected output. No install is needed.",
+    "result": "Expect 4, 7. Without a trial, installation success and willingness to pay are both unknown.",
+    "on_error": "If the result differs, record the version, steps and actual output. Repair the free example first.",
+    "next_step": "Use the interview sheet to check the latest obstacle, workaround and cost.",
+    "evidence_boundary": "Teaching example. No verified customer demand, order or payment."
+  }
+}
